@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ටෙනුර පින්සර – ගණිත පන්තිය</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F7FB; --ink:#12233F; --muted:#51607A; --card:#FFFFFF; --line:#D5DCE8;
+  --accent:#0E8F8A; --accent-ink:#FFFFFF; --warm:#F2B134; --slot:#E6ECF5;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0E1626; --ink:#E8EEF8; --muted:#9AA9C2; --card:#16223A; --line:#2A3A58;
+    --accent:#2CC4BC; --accent-ink:#0E1626; --slot:#1D2B47; color-scheme:dark;
+  }
+}
+html{scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Sinhala",system-ui,sans-serif;line-height:1.85;font-size:17px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+
+/* Hero */
+header.hero{padding:56px 0 40px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1fr 240px;gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,7vw,56px);line-height:1.25;margin:0 0 10px;font-weight:800}
+.hero p.lead{font-size:19px;color:var(--muted);margin:0 0 22px;max-width:46ch}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600}
+a:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px}
+.nav a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+.nav a:hover{color:var(--ink)}
+.portrait{aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--slot);margin:0}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+
+/* Sections */
+h2{font-size:28px;margin:0 0 6px;font-weight:800}
+section{padding:48px 0}
+.sub{color:var(--muted);margin:0 0 28px}
+.qa{border-left:4px solid var(--accent);padding:2px 0 2px 18px;margin:0 0 26px}
+.qa h3{margin:0 0 4px;font-size:18px;font-weight:600;color:var(--accent)}
+.qa p{margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 36px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.fact b{display:block;font-size:22px}
+.fact span{font-size:14px;color:var(--muted)}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.shot{position:relative;margin:0;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:var(--slot)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;font-size:14px;line-height:1.5;color:#fff;background:linear-gradient(transparent,rgba(10,20,40,.82))}
+.shot.wide{grid-column:1/-1;aspect-ratio:16/9}
+
+/* Timetable */
+.tablewrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--muted);font-size:15px}
+tr:last-child td{border-bottom:0}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+
+/* Contact */
+.contact{background:var(--ink);color:var(--bg);border-radius:22px;padding:36px 28px;text-align:center}
+.contact h2{color:var(--bg)}
+.contact .btn{background:var(--warm);color:#12233F;font-size:20px;margin-top:10px}
+footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:14px}
+
+@media(max-width:640px){.hero-grid{grid-template-columns:1fr}.portrait{max-width:240px}}
+@media(max-width:520px){.gallery{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>ටෙනුර පින්සර</h1>
+      <p class="lead">ගණිතය ප්‍රායෝගික යෙදීම් එක්ක උගන්වන කණ්ඩායම් පන්තියක්.</p>
+      <a class="btn" href="https://wa.me/94710465979">WhatsApp එකෙන් අමතන්න</a>
+      <nav class="nav">
+        <a href="#about">මා ගැන</a>
+        <a href="#photos">ඡායාරූප</a>
+        <a href="#timetable">පන්ති කාලසටහන</a>
+        <a href="#contact">සම්බන්ධ වන්න</a>
+      </nav>
+    </div>
+    <figure class="portrait">
+      <img src="01.jpg" alt="ටෙනුර පින්සර">
+    </figure>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>මා ගැන</h2>
+    <p class="sub">ප්‍රශ්න සහ පිළිතුරු</p>
+
+    <!-- <div class="facts">
+      <div class="fact"><b>මොරටුව</b><span>විශ්වවිද්‍යාලය, AI උපාධිය</span></div>
+      <div class="fact"><b>2.0505</b><span>A/L Z-score (2වන වතාව)</span></div>
+      <div class="fact"><b>3</b><span>International conference පර්යේෂණ පත්‍රිකා</span></div>
+    </div> -->
+
+    <div class="qa"><h3>ඔබ කවුද?</h3><p>මම ටෙනුර පින්සර.</p></div>
+
+    <div class="qa"><h3>ඔයා මේ වෙනකොට මොනවද කරන්නේ?</h3><p>මම මොරටුව කැම්පස් එකේ AI උපාධියේ අවසන් වසරේ ශිෂ්‍යයෙක්. ඊට අමතරව ඉලෙක්ට්‍රොනික විද්‍යාව සහ AI තාක්ෂණය ගැන පර්යේෂණ කටයුතුත් කරගෙන යනවා.</p></div>
+
+    <div class="qa"><h3>පාසල් කාලය ගැන කිව්වොත්?</h3><p>මම ඉස්කෝලේ ගියේ මොරටු මහා විද්‍යාලයට. ඒකමයි A/L කළෙත්.</p></div>
+
+    <div class="qa"><h3>එතකොට සාමාන්‍ය පෙළ ප්‍රතිඵල?</h3><p>මට O/L වලට අත්තටම සාමාන්‍ය ප්‍රතිඵලයක් තමයි තිබුණේ. A3 B3 C2 S1 වගේ ප්‍රතිඵලයක්. A තිබුණේ ගණිතය, විද්‍යාව, බුද්ධාගම කියන විෂයන් වලට.</p></div>
+
+    <div class="qa"><h3>එතකොට උසස් පෙළ?</h3><p>A/L අත්තටම 1වෙනි වතාවේදී AAB එකක් ආවා. හැබැයි තිබුණේ 1.6 ගාණක Z-score එකක්. පොඩි කාලේ ඉඳලම මට ඕන වුණේ මොරටුව කැම්පස් එකටම යන්න. ඒ නිසා මම ආපහු A/L කරලා, 2වෙනි වතාවේදී 2.0505 වගේ Z-score එකක් එක්ක මොරටුව කැම්පස් එකට එන්න පුළුවන් වුණා.</p></div>
+
+    <div class="qa"><h3>O/L සාමාන්‍ය ප්‍රතිඵලයක් වුණාට A/L හොඳට කළා නේද?</h3><p>අත්තටම O/L A 9ක් නැති වුණාට, අපේ ඉස්කෝලේ section එකෙන් ගණිතයට වැඩිම ලකුණු ගත්ත ළමයා මම. පොඩි හැකියාවක් ගණිතයට තිබුණා. ඒ වගේම පොඩි කාලේ ඉඳලම ඉලෙක්ට්‍රොනික්ස් වලට ලොකු ආසාවක් තිබුණා. ඒ නිසා තමයි A/L ගණිත අංශය තෝරගත්තේ.</p></div>
+
+    <div class="qa"><h3>A/L කළ විෂයන්වලින් ඔබ වැඩිපුරම ආසා කළ විෂය මොකක්ද?</h3><p>රසායන විද්‍යාවට තමයි මුලදී ගොඩක් ආසා වුණේ. හැබැයි වැඩිපුරම ලකුණු තිබුණේ සංයුක්ත ගණිතයට.</p></div>
+
+    <div class="qa"><h3>කැම්පස් එකේ වැඩ කටයුතු කොහොමද?</h3><p>ඔව්, මම ගොඩක්ම ප්‍රගුණ කරන්නේ AI system එකක් පොඩි microcontroller එකක් ඇතුළේ run කරන්නේ කොහොමද කියන දේ ගැන. ඒකට අත්තටම ගොඩක් ගණිතමය විදිහට දේවල් optimize කරන්න ඕනේ. මේ වෙද්දී මම පර්යේෂණ පත්‍රිකා 3ක් international conference වල publish කරලා තියෙනවා. ඒ හැමෙකක්ම අදාළ වෙන්නේ AI තාක්ෂණයටයි.</p></div>
+
+    <div class="qa"><h3>ඉස්සරහට A/L කරන්න ඉන්න ළමයින්ට මොකක්ද කියන්න තියෙන්නේ?</h3><p>අත්තටම දැන් AI තාක්ෂණය වගේ දේවල් එක්ක ලෝකේ ගොඩක් වෙනස් වෙලා තියෙන්නේ. අපි දේවල් ඉගෙන ගන්න ඕනේ ඒවා අත්තටම යෙදෙන්නේ මොන තැන් වලද කියන අවබෝධයත් එක්ක. සරල උදාහරණයක්: O/L කළේ අපි ඉගෙන ගත්ත න්‍යාස (matrices) ගැන අපිට ලොකු යෙදීමක් තේරුණේ නෑ. හැබැයි අපි ChatGPT වගේ LLM එකක් ගත්තොත්, ඒක ඇතුළේ තියෙන්නේ න්‍යාස සම්බන්ධ ගණිත කර්ම රාශියක්. ඔය වගේ, අපි ඉගෙන ගන්න හැම ගණිත සංකල්පයකටම ප්‍රායෝගික යෙදීමක් තියෙනවා.</p></div>
+
+    <div class="qa"><h3>ඔයා හදාරලා තියෙන දේවල් එක්ක බලද්දී ඒ ගැන ලොකු අවබෝධයක් ඇති නේද?</h3><p>ඔව්. අනිවාර්යයෙන්ම ඉගෙන ගන්න හැමදේම ගැන ලොකු අවබෝධයක් ලබාදෙන්න පුළුවන්, ප්‍රායෝගික යෙදීම් එක්ක.</p></div>
+
+    <div class="qa"><h3>ඉතින් කොහෙද පන්ති පවත්වන්නේ?</h3><p>Physical classes කරන්නේ රාවතාවත්තේ Nethya institute එකේ. Group class එකක් තමයි කරන්නේ. ගොඩක් ළමයි ගන්නේ නෑ පන්තියට. හැබැයි ගන්න සීමිත ප්‍රමාණයට, ඔවුන්ගේ සමත්කමට වග කියනවා.</p></div>
+
+    <div class="qa"><h3>සම්බන්ධ කරගන්න පුළුවන් කොහොමද?</h3><p>මගේ WhatsApp number එකට message එකක් දාන්න. සියලුම විස්තර දැනගන්න පුළුවන්: <a href="https://wa.me/94710465979" style="color:var(--accent)">0710465979</a></p></div>
+  </section>
+
+  <section id="photos">
+    <h2>ඡායාරූප</h2>
+    <p class="sub">සම්මාන, සම්මන්ත්‍රණ සහ මගේ නිර්මාණ.</p>
+    <div class="gallery">
+      <figure class="shot">
+        <img src="2.jpg" alt="SLAAI Best Undergraduate AI Project Award" style="object-position:40% 35%">
+        <figcaption>SLAAI Best Undergraduate AI Project Award, 2025</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="3.jpg" alt="ICIPRoB International Conference" style="object-position:70% 40%">
+        <figcaption>ICIPRoB International Conference</figcaption>
+      </figure>
+      <figure class="shot wide">
+        <img src="4.jpg" alt="TinyML Project">
+        <figcaption>TinyML Project</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="timetable">
+    <h2>පන්ති කාලසටහන</h2>
+    <p class="sub">රාවතාවත්ත, Nethya institute · කණ්ඩායම් පන්ති</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>කණ්ඩායම</th><th>දිනය</th><th>වේලාව</th><th>ස්ථානය</th></tr></thead>
+        <tbody>
+          <tr><td>—</td><td>—</td><td>—</td><td>Nethya institute, රාවතාවත්ත</td></tr>
+          <tr><td>—</td><td>—</td><td>—</td><td>Nethya institute, රාවතාවත්ත</td></tr>
+          <tr><td>—</td><td>—</td><td>—</td><td>Nethya institute, රාවතාවත්ත</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">කාලසටහන තවම එක් කර නැත.</p>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>පන්තියට එක්වෙන්න</h2>
+      <p>WhatsApp message එකක් දාන්න. සියලුම විස්තර දැනගන්න පුළුවන්.</p>
+      <a class="btn" href="https://wa.me/94710465979">0710465979</a>
+    </div>
+  </section>
+
+</main>
+<footer>© ටෙනූර පින්සර</footer>
+
+</body>
+</html>
